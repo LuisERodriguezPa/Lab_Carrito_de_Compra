@@ -1,0 +1,19 @@
+#header{
+    background-color: #0B81E0;
+    color: white
+}
+.col .card{
+    height: 100%;
+}
+.card-body{
+    flex-grow: 0;
+}
+#lista-carrito{
+    list-style: none;
+    padding: 0;
+    border-radius: 5px;
+    border: 1px solid #abeccf;
+}
+#lista-carrito li{
+    padding: 10px 20px;
+}
