@@ -10,9 +10,9 @@
 </head>
 <body>
     <header id="header" >
-        <nav class="navbar container">
+        <nav class="navbar container align-items-center">
             <h1>MiniMarket</h1>
-            <p>Productos en el carrito<span class="badge">0</span></p>
+            <h4>Productos en el carrito <span class="badge">0</span></h4>
         </nav>
     </header>
     <main class="container">
@@ -27,8 +27,8 @@
                         <img src="https://http2.mlstatic.com/D_NQ_NP_617287-MLA99468093704_112025-O.webp" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">SSD Kingston 1tb</h5>
-                            <h5 class="precio">$570.624</h5>
-                            <button class="btn btn-agregar btn-success" data-nombre="ssd" data-precio="570624">Agregar al carrito</button>
+                            <h5>$570.624</h5>
+                            <button class="btn btn-agregar btn-success" data-nombre="Unidad de estado Solido Kingston 1TB" data-precio="570624">Agregar al carrito</button>
                         </div>
                     </div>
                 </div>
@@ -38,8 +38,8 @@
                         <img src="https://exitocol.vtexassets.com/arquivos/ids/12430459/memoria-ram-para-portatil-8gb-ddr4-3200-mhz-adata.jpg?v=637853960489770000" class="card-img-top" alt="memoria ram">
                         <div class="card-body">
                             <h5 class="card-title">Memoria Ram Para Portatil 8Gb Ddr4 3200 Mhz Adata</h5>
-                            <h5 class="precio">$399.900</h5>
-                            <button class="btn btn-agregar btn-success" data-nombre="memoria ram" data-precio="399900">Agregar al carrito</button>
+                            <h5>$399.900</h5>
+                            <button class="btn btn-agregar btn-success" data-nombre="Memoria ram para portatil 8Gb DDR4" data-precio="399900">Agregar al carrito</button>
                         </div>
                     </div>
                 </div>
@@ -49,8 +49,8 @@
                         <img src="https://gorilagames.com/img/Public/1019-producto-procesador-ryzen-5-5500-am4-7389.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Procesador Amd Ryzen 5 5500</h5>
-                            <h5 class="precio">$400.000</h5>
-                            <button class="btn btn-agregar btn-success" data-nombre="procesador" data-precio="400000">Agregar al carrito</button>
+                            <h5>$400.000</h5>
+                            <button class="btn btn-agregar btn-success" data-nombre="Procesador AMD Ryzen 5500" data-precio="400000">Agregar al carrito</button>
                         </div>
                     </div>
                 </div>
@@ -61,7 +61,7 @@
                         <div class="card-body">
                             <h5 class="card-title">MotherBoard GIGABYTE B550M K  </h5>
                             <h5 class="precio">$254.728</h5>
-                            <button class="btn btn-agregar btn-success" data-nombre="motherboard" data-precio="254728">Agregar al carrito</button>
+                            <button class="btn btn-agregar btn-success" data-nombre="MotherBoard GIGABYTE B550M K" data-precio="254728">Agregar al carrito</button>
                         </div>
                     </div>
                 </div>
@@ -69,12 +69,12 @@
             </div>
 
         </section>
-        <section class="carrito mt-5">
+        <section class="carrito my-5">
             <h2>Carrito</h2>
             <ul id="lista-carrito" class="bg-success-subtle">
-                <li id="lista_vacia">Tu carrito esta vacio</li>
+                <li id="item_vacio">Tu carrito esta vacio</li>
             </ul>
-            <h3>Total: <span class="" id="total">$0</span></h3>
+            <h3>Total: <span id="total"></span></h3>
             <button class="btn btn-outline-danger" id="btn-vaciar">Vaciar Carrito</button>
         </section>
     </main>
